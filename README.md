@@ -1,70 +1,168 @@
-# Getting Started with Create React App
+# 🎓 Webinar Platform (Fullstack)
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A fullstack webinar management platform where admins can create webinars and users can register, join sessions, and access shared resources.
 
-## Available Scripts
+## 🛠️ Tech Stack
 
-In the project directory, you can run:
+### Frontend
 
-### `npm start`
+* React.js
+* Tailwind CSS
+* Framer Motion
+* React Router
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+### Backend
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+* Spring Boot
+* REST APIs
+* JPA / Hibernate
 
-### `npm test`
+### Database
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
-
-### `npm run build`
-
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+* H2 (for deployment) / MySQL (local)
 
 ### Deployment
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+* Frontend → Vercel
+* Backend → Render
 
-### `npm run build` fails to minify
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## ✨ Features
+
+### 🔐 Authentication
+
+* User Registration & Login
+* Role-based access (Admin / User)
+
+### 👨‍🏫 Admin Features
+
+* Create webinars
+* Start / End live sessions
+* Upload resources (PDF, links, recordings)
+* View registered users
+* Delete webinars
+
+### 👨‍🎓 User Features
+
+* View all webinars
+* Register / Unregister
+* Join live sessions
+* Access uploaded resources
+
+### 📦 System Features
+
+* Responsive UI
+* Session management using localStorage
+* Real-time updates
+* Clean dashboard design
+
+---
+
+## 🔗 API Endpoints
+
+### Authentication
+
+* `POST /api/auth/register` → Register user
+* `POST /api/auth/login` → Login user
+
+### Webinars
+
+* Create Webinar
+* Fetch Webinars
+* Delete Webinar
+
+### Resources
+
+* Upload resources to webinar
+
+---
+
+## 📁 Project Structure
+
+```
+webinar-platform/
+ ├── frontend/   # React Application
+ └── backend/    # Spring Boot Application
+```
+
+---
+
+## ⚙️ Installation & Setup
+
+### 1️⃣ Clone Repository
+
+```bash
+git clone https://github.com/your-username/webinar-platform.git
+cd webinar-platform
+```
+
+---
+
+### 2️⃣ Run Backend
+
+```bash
+cd backend
+./mvnw spring-boot:run
+```
+
+---
+
+### 3️⃣ Run Frontend
+
+```bash
+cd frontend
+npm install
+npm start
+```
+
+---
+
+## 🌐 Deployment
+
+### Backend (Render)
+
+* Connect GitHub repo
+* Set root directory → backend
+* Build: `./mvnw clean install`
+* Start: `java -jar target/*.jar`
+
+### Frontend (Vercel)
+
+* Import project
+* Set root directory → frontend
+* Deploy
+
+---
+
+## 👥 Team Contribution
+
+| Member   | Responsibility                                    |
+| -------- | ------------------------------------------------- |
+| V.RAMANUJA | Frontend (UI/UX, Routing, Validation)             |
+| M.L.V.SRIRAM | Backend (APIs, Authentication, Database)          |
+| K.SEKHAR SAHIL | Integration (API calls, Session, Git, Deployment) |
+
+---
+
+## 📌 Key Highlights
+
+* Fullstack architecture (React + Spring Boot)
+* Role-based system
+* REST API integration
+* Clean UI & responsive design
+* Deployed and accessible online
+
+---
+
+## 📄 License
+
+This project is for educational and demonstration purposes.
+
+---
+
+## 🙌 Acknowledgement
+
+Built as part of a fullstack web development project / hackathon.
+
+---
